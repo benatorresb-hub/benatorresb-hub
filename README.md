@@ -18,6 +18,7 @@
 
 ---
 
-### Contact
+### 📩 Contact
+Open to new projects and collaborations.
 
 [LinkedIn](https://www.linkedin.com/in/benatorres/)
