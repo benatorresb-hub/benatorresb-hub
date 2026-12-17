@@ -20,6 +20,6 @@
 
 ### 📩 Contact
 Open to new projects and collaborations.
-Let’s connect:
+✷ Let’s connect:
 
 [LinkedIn](https://www.linkedin.com/in/benatorres/)
