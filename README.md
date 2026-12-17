@@ -10,4 +10,4 @@ Junior Software Developer • Background in arts, research, project management, 
 <!-- Add projects here -->
 
 ### Contact
-[LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/benatorres/) · [Portfolio](YOUR_PORTFOLIO_URL)
