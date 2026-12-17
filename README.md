@@ -12,8 +12,5 @@ Junior Software Developer • Background in arts, research, project management, 
 
 **DevOps & Tools:** Git, GitHub, Postman
 
-### Projects
-<!-- Add projects here -->
-
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/benatorres/) · [Portfolio](YOUR_PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/benatorres/)
