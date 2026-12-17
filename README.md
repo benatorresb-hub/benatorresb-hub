@@ -2,8 +2,8 @@
 
 **Junior Software Developer**
 
-Background in arts, research, project management, and public administration.  
-Passionate about new technologies and the future of AI.
+• Background in arts & research, project management, and public administration.  
+♥ Passionate about new technologies and the future of AI.
 
 ---
 
